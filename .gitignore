@@ -1,0 +1,32 @@
+# Vendor software and anything extracted from it never ships
+*.zip
+*.7z
+*.exe
+*.dll
+*.msi
+*.db
+*.db.bak_*
+extracted*/
+gcc_*/
+gbt_*/
+*_listing.txt
+
+# Third-party deps and tool caches
+pydeps*/
+.codex_tmp/
+tools/7zip/
+__pycache__/
+venv/
+dist/
+build/
+
+# Run output
+GCC_Server2019_Run_*.log
+*.log
+output/
+.env
+.env.*
+.vscode/
+.idea/
+.claude/
+.agents/

@@ -9,6 +9,10 @@ Gets **GIGABYTE Control Center**, a consumer-only fan/RGB/GPU utility, installed
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Built with Codex](https://img.shields.io/badge/Built%20with-OpenAI%20Codex-412991)
 
+<!-- showcase:banner:start -->
+> 🧭 Part of **Abdul Raqeeb Khatri's portfolio**: [📂 Hub](https://github.com/Ark310/portfolio) · [🌐 Site](https://ark310.github.io) · [💼 Experience](https://github.com/Ark310/experience)
+<!-- showcase:banner:end -->
+
 ## Overview
 
 GCC installed on Server 2019 but could not talk to the GPU (`GvReadI2C fail → GetFWVersion fail → temperature range fail`). The vendor only supports Windows 10/11. Instead of giving up or running a 900 MB installer repeatedly, the package was taken apart. It is an NSIS installer with a 7z payload, and it contains a SQLite **device-support database** that was missing this card's exact PCI subsystem key.
@@ -16,6 +20,20 @@ GCC installed on Server 2019 but could not talk to the GPU (`GvReadI2C fail → 
 A single PowerShell script now installs GCC with the right compatibility settings and adds the missing entry, keeping a backup. **It worked on the target machine.**
 
 ➡️ Full write-up: [docs/reverse-engineering.md](docs/reverse-engineering.md)
+
+<!-- showcase:why-impact:start -->
+## 💡 Why I Built It
+
+A consumer fan/RGB/GPU utility installed on Windows Server 2019 but couldn't talk to the graphics card, and the vendor only supports Windows 10/11.
+
+## 📈 Impact
+
+- Root-caused the failure to one missing PCI subsystem entry in the installer's SQLite device database.
+- A single PowerShell script now installs it with the right compatibility settings and patches the entry with a backup, and it worked on the target machine.
+- About 36 minutes from the pasted error log to a working fix.
+
+`~36 min to fix` · `0 parser errors`
+<!-- showcase:why-impact:end -->
 
 ## Features
 
@@ -97,3 +115,9 @@ Not affiliated with or endorsed by GIGABYTE. This repo contains **no GIGABYTE so
 ---
 
 Author: **Abdul Raqeeb Khatri** · `git clone https://github.com/Ark310/gcc-server-2019-installer.git`
+
+<!-- showcase:footer:start -->
+---
+
+<p align="center"><a href="https://github.com/Ark310/portfolio">← Back to the portfolio hub</a> · <a href="https://ark310.github.io">Interactive site</a> · <a href="https://github.com/Ark310/experience">Experience</a></p>
+<!-- showcase:footer:end -->
